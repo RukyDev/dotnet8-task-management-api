@@ -25,6 +25,7 @@ builder.Services.AddTransient<IExternalService, ExternalService>();
 builder.Services.AddHttpClient<IExternalService, ExternalService>();
 builder.Services.Configure<ApiSettings>(builder.Configuration.GetSection("ApiSettings"));
 builder.Services.AddTransient<ITodoService, TodoService>();
+builder.Services.AddScoped<ICategoryService, CategoryService>();
 builder.Services.Configure<ApiSettings>(builder.Configuration.GetSection("ExternalApis"));
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle

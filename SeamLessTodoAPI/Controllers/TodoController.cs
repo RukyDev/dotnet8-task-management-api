@@ -19,7 +19,7 @@ namespace SeamLessTodoAPI.Controllers
         }
 
         // Create a To-Do
-        [HttpPost]
+        [HttpPost("CreateTodo")]
         public async Task<IActionResult> CreateTodoAsync([FromBody] TodoDto todoDto)
         {
             try
