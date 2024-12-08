@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SeamLessTodoAPI", "SeamLessTodoAPI\SeamLessTodoAPI.csproj", "{96359F3F-693B-4704-9CFE-96AD792F4819}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SeamLessTodoAPI.Test", "SeamLessTodoAPI.Test\SeamLessTodoAPI.Test.csproj", "{D6E0C987-C5C0-4DB0-9428-FC72818EB6CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{96359F3F-693B-4704-9CFE-96AD792F4819}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96359F3F-693B-4704-9CFE-96AD792F4819}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96359F3F-693B-4704-9CFE-96AD792F4819}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96359F3F-693B-4704-9CFE-96AD792F4819}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6E0C987-C5C0-4DB0-9428-FC72818EB6CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6E0C987-C5C0-4DB0-9428-FC72818EB6CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6E0C987-C5C0-4DB0-9428-FC72818EB6CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6E0C987-C5C0-4DB0-9428-FC72818EB6CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {67CB83CB-539B-44DB-8AC3-2DDEA389F868}
+	EndGlobalSection
+EndGlobal
